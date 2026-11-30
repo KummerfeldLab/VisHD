@@ -20,6 +20,7 @@ COLORS = {
     "hotspots2": (0, 255, 0),
     "SASP": (0, 255, 0),  # LimeGreen for high visual pop
     "EMC": (255, 255, 0),  # Cyan gives crisp contrast on grayscale
+    "Extra_Cellular_Matrix": (255, 255, 0),  # Cyan gives crisp contrast on grayscale
     "Anti_Apoptotic": (0, 128, 255),  # Orange for a warm tone
     "Cell_Cycle_Related": (0, 230, 255),  # Yellow for maximum brightness
 }
