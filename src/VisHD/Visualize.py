@@ -145,7 +145,8 @@ def make_multi_annotated_image(samplename, positions, barcodes, spaceranger_dir,
     overlay = tif.copy()
     for cat, bc in barcodes.items():
         filtered = positions.filter(pl.col('barcode').is_in(bc))
-        print(cat, colors[cat], end=' ')
+        print('\t', cat, end=' ')
+        print(colors[cat])
         if 'hotspots'in cat:
             draw_spots(overlay, filtered, colors[cat], sidelength=sqr_pxls)
         else:
